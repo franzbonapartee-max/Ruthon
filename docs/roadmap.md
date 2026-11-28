@@ -7,22 +7,24 @@
 - [ ] CI and linting
 
 ## Phase 1 - See
-- [ ] Desktop screenshot capture
-- [ ] Screenshot metadata
-- [ ] OCR pipeline
-- [ ] Visual/UI state representation
+- [x] Desktop screenshot capture
+- [x] Screenshot metadata
+- [x] OCR pipeline
+- [x] Visual/UI observation contract
 
 ## Phase 2 - Act
-- [ ] Mouse movement
-- [ ] Click, scroll, drag
-- [ ] Keyboard input and hotkeys
-- [ ] Emergency stop
+- [x] Mouse movement
+- [x] Click, scroll, drag
+- [x] Keyboard input and hotkeys
+- [x] Emergency stop
+- [x] Vendor-neutral brain interface
 
 ## Phase 3 - Closed Loop
-- [ ] Observe -> decide -> act
-- [ ] Timeouts
-- [ ] Verification
-- [ ] Retry policies
+- [x] Observe -> decide -> act
+- [x] Action timeouts/bounds
+- [x] State verification interface
+- [x] Retry and recovery path
+- [x] Structured run history
 
 ## Phase 4 - Autonomy
 - [ ] Goal decomposition
