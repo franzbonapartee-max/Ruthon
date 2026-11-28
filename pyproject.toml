@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ruthon"
-version = "0.3.0"
+version = "0.4.0"
 description = "A general-purpose autonomous desktop robot"
 readme = "README.md"
 requires-python = ">=3.11"
